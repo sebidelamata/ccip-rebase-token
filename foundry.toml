@@ -2,7 +2,7 @@
 src = "src"
 out = "out"
 libs = ["lib"]
-rpc_endpoints = { sepolia-eth = "$SEPOLIA_RPC", arb-sepolia = "$ARBITRUM_SEPOLIA_RPC" }
+rpc_endpoints = { sepolia-eth = "${SEPOLIA_RPC}", arb-sepolia = "${ARBITRUM_SEPOLIA_RPC}" }
 remappings=[
     '@openzeppelin=lib/openzeppelin-contracts',
     '@ccip=lib/ccip',
